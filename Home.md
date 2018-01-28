@@ -8,8 +8,22 @@
     * Starting creating a new repository
     * Joining in some existing repository
     * [Add, commit, push, pull and the basic workflow](https://github.com/UnbDroid/AprendendoGithub/wiki/Add,-commit,-push,-pull-and-the-basic-workflow.)
-* History and versions
+    * Editing files, recursive add and backing out changes
+    * Renaming, moving and deleting
+    * History and versions
+    * Alias and Gitignore
+* Comparing
+    * Working directory and Staging area
+    * Working directory and Git repository
+    * Staging area and Git repository
+    * Between commits
+    * Local and Remote master branches
 * Branching and Merging
+    * Basic
+    * Fast Forward Merges
+    * Disable Fast Forward
+    * Automatic Merges
+    * Conflicting Merges
 * Rebasing
 * Stashing
 * Tagging
