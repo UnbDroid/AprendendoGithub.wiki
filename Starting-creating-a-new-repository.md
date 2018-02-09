@@ -15,7 +15,8 @@ Frist, go to a working folder, where your files and git repository are going to 
 
 ```
 mkdir ~/GitHub
-cd ~/GitHub/```
+cd ~/GitHub/
+```
 
 Now, our project name(or repository name if you prefer) is ```FristRepository```. To do that, type the commands:
 
