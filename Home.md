@@ -6,7 +6,7 @@
     * [Visual Merge and Diff tool installation](https://github.com/UnbDroid/AprendendoGithub/wiki/Visual-Merge-and-Diff-tool-installation)
 * The basic
     * [Starting creating a new repository](https://github.com/UnbDroid/AprendendoGithub/wiki/Starting-creating-a-new-repository)
-    * Joining in some existing repository
+    * [Joining in some existing repository](https://github.com/UnbDroid/AprendendoGithub/wiki/Joining-in-some-existing-repository)
     * [Add, commit, push, pull and the basic workflow](https://github.com/UnbDroid/AprendendoGithub/wiki/Add,-commit,-push,-pull-and-the-basic-workflow.)
     * Editing files, recursive add and backing out changes
     * Renaming, moving and deleting
