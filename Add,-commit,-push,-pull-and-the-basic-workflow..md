@@ -34,6 +34,8 @@ Now, the basic commands that we are going to use are
 * $ git pull
 * $ git push
 
+![Add and commit](https://i.stack.imgur.com/1wPcg.png)
+
 ## Add command
 
 The command ```git add``` is to
@@ -43,3 +45,8 @@ And let's introduce an new concept: working space
 The working directory is the directory where you can see through the files manager. Everything that you create, edit
 
 Futhermore we are going to explain more about this workflow.
+
+## Credits
+
+[The frist image](https://www.teaching-materials.org/github-desktop/github#/)
+[The second image](https://pt.stackoverflow.com/questions/65832/fluxo-de-trabalho-workflow-git-usando-github)
