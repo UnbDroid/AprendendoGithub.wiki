@@ -22,7 +22,9 @@ To understand about these 3 stages, we have to know the basic commands. Let's su
 * Box B means Staging Area
 * Box C means Repository
 
-If your ```workspace``` is clean, everything you see inside your folders is inside de Box C.
+Imagine that you have a file called ```text.txt``` in Box C, another ```text.txt``` in Box B and another one ```text.txt``` in Box A, everyone is different of another. If you 
+
+If you have just created a repository or cloned someone, your ```workspace```is clean. If your ```workspace``` is clean, everything you see inside your folders is inside the Box C.
 
 # The basic commands
 
@@ -36,17 +38,16 @@ Now, the basic commands that we are going to use are
 
 ![Add and commit](https://i.stack.imgur.com/1wPcg.png)
 
-## Add command
+If you have just created a new repository or cloned, your workspace is clean. To know if your workspace is clean, just type ```git status``` and if there is the message ```working directory clean``` then your workspace is clean.
 
-The command ```git add``` is to
-
-And let's introduce an new concept: working space
-
-The working directory is the directory where you can see through the files manager. Everything that you create, edit
-
-Futhermore we are going to explain more about this workflow.
+* The command ```git status``` show informations about the files modified.
+* The command ```git add``` move some file from Box A to Box B
+* The command ```git commit``` move all the files from Box B to Box C
+* The command ```git pull``` verifies if there is any changes between your last commit and the Remote Repository
+* The command ```git push``` makes a upload of your commits to the Remote Repository
 
 ## Credits
 
 [The frist image](https://www.teaching-materials.org/github-desktop/github#/)
+
 [The second image](https://pt.stackoverflow.com/questions/65832/fluxo-de-trabalho-workflow-git-usando-github)
