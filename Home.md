@@ -4,4 +4,4 @@ O mesmo curso é dado em inglês e português. Às vezes você verá a página e
 
 [English tutorial. Tutorial em Ingles.](https://github.com/UnbDroid/AprendendoGithub/wiki/English)
 
-[Tutorial em Portugues. Portuguese tutorial.](https://github.com/UnbDroid/AprendendoGithub/wiki/Portuguese)
+[Tutorial em Portugues. Portuguese tutorial.](https://github.com/UnbDroid/AprendendoGithub/wiki/Portugues)
