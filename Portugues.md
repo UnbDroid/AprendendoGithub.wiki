@@ -1,4 +1,4 @@
-Todos os tutoriais estão em português. Contudo, se você quiser um tutorial em inglês [clique aqui](https://github.com/UnbDroid/AprendendoGithub/wiki).
+Todos os tutoriais estão em português. Contudo, se você quiser um tutorial em inglês [clique aqui](https://github.com/UnbDroid/AprendendoGithub/wiki/English).
 
 * [Introdução](https://github.com/UnbDroid/AprendendoGithub/wiki/Introdu%C3%A7%C3%A3o)
 * [Objetivo](https://github.com/UnbDroid/AprendendoGithub/wiki/Objetivo)
