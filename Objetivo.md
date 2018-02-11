@@ -1,0 +1,1 @@
+Aprendendo Git, nós usaremos para compartilhar códigos e controlar versões dos códigos.
