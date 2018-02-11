@@ -1,4 +1,4 @@
-## English
+## [English](https://github.com/UnbDroid/AprendendoGithub/wiki/English)
 
 * [Introduction](https://github.com/UnbDroid/AprendendoGithub/wiki/Introduction)
 * [Objective](https://github.com/UnbDroid/AprendendoGithub/wiki/Objective)
@@ -33,7 +33,7 @@
 * [Usefull links](https://github.com/UnbDroid/AprendendoGithub/wiki/Usefull-links)
 * [Credits](https://github.com/UnbDroid/AprendendoGithub/wiki/Credits)
 
-## Portuguese
+## [Portugues](https://github.com/UnbDroid/AprendendoGithub/wiki/Portugues)
 
 * Introdução
 * Objetivo
