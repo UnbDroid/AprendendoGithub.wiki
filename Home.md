@@ -1,34 +1,7 @@
-All the tutorials are in English. Othehrwise, if you want a tutorial in portuguese, [click here](https://github.com/UnbDroid/AprendendoGithub/wiki/Indice).
+The same course is given in English and Portuguese. Sometimes you will see the English page but not the same in Portuguese because the tutorials are not already done and we are building it.
 
-* [Introduction](https://github.com/UnbDroid/AprendendoGithub/wiki/Introduction)
-* [Objective](https://github.com/UnbDroid/AprendendoGithub/wiki/Objective)
-* Installing and configuring the necessary
-    * [Installing the git](https://github.com/UnbDroid/AprendendoGithub/wiki/Installing-the-git)
-    * [Installing a text editor](https://github.com/UnbDroid/AprendendoGithub/wiki/Installing-a-text-editor)
-    * [Visual Merge and Diff tool installation](https://github.com/UnbDroid/AprendendoGithub/wiki/Visual-Merge-and-Diff-tool-installation)
-* The basic
-    * [Starting creating a new repository](https://github.com/UnbDroid/AprendendoGithub/wiki/Starting-creating-a-new-repository)
-    * [Joining in some existing repository](https://github.com/UnbDroid/AprendendoGithub/wiki/Joining-in-some-existing-repository)
-    * [Basic workflow](https://github.com/UnbDroid/AprendendoGithub/wiki/The-basic-workflow)
-    * [Status, add, commit, pull and push](https://github.com/UnbDroid/AprendendoGithub/wiki/Status,-add,-commit,-pull-and-push-commands)
-    * Editing files, recursive add and backing out changes
-    * Renaming, moving and deleting
-    * History and versions
-    * Alias and Gitignore
-* Comparing
-    * Working directory and Staging area
-    * Working directory and Git repository
-    * Staging area and Git repository
-    * Between commits
-    * Local and Remote master branches
-* Branching and Merging
-    * Basic
-    * Fast Forward Merges
-    * Disable Fast Forward
-    * Automatic Merges
-    * Conflicting Merges
-* Rebasing
-* Stashing
-* Tagging
-* [Usefull links](https://github.com/UnbDroid/AprendendoGithub/wiki/Usefull-links)
-* [Credits](https://github.com/UnbDroid/AprendendoGithub/wiki/Credits)
+O mesmo curso é dado em inglês e português. Às vezes você verá a página em ingles mas não a mesma em português porque os tutoriais ainda não estão prontos e estamos construindo isso.
+
+[English tutorial. Tutorial em Ingles.](https://github.com/UnbDroid/AprendendoGithub/wiki/English)
+
+[Tutorial em Portugues. Portuguese tutorial.](https://github.com/UnbDroid/AprendendoGithub/wiki/Portuguese)
