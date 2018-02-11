@@ -1,7 +1,7 @@
 Todos os tutoriais estão em português. Contudo, se você quiser um tutorial em inglês [clique aqui](https://github.com/UnbDroid/AprendendoGithub/wiki).
 
 * Introdução
-* Objjetivo
+* Objetivo
 * Instalando e configurando o necessário
     * Instalando o git
     * Instalando um editor de texto
