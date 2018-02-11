@@ -37,10 +37,10 @@
 
 * [Introdução](https://github.com/UnbDroid/AprendendoGithub/wiki/Introdu%C3%A7%C3%A3o)
 * [Objetivo](https://github.com/UnbDroid/AprendendoGithub/wiki/Objetivo)
-* Instalando e configurando o necessário
+* [Instalando e configurando o necessário](https://github.com/UnbDroid/AprendendoGithub/wiki/Instalando-e-configurando-o-necess%C3%A1rio)
     * [Instalando o git](https://github.com/UnbDroid/AprendendoGithub/wiki/Instalando-o-git)
-    * Instalando um editor de texto
-    * Visual Merge e Diff tool instalação
+    * [Instalando um editor de texto](https://github.com/UnbDroid/AprendendoGithub/wiki/Instalando-um-editor-de-texto)
+    * [Visual Merge e Diff tool instalação](https://github.com/UnbDroid/AprendendoGithub/wiki/Visual-Merge-e-Diff-tool-instala%C3%A7%C3%A3o)
 * O basico
     * Iniciando um novo repositório
     * Fazendo parte de um repositório já existente
