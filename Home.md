@@ -1,3 +1,5 @@
+All the tutorials are in English. Othehrwise, if you want a tutorial in portuguese, [click here](https://github.com/UnbDroid/AprendendoGithub/wiki/Indice).
+
 * [Introduction](https://github.com/UnbDroid/AprendendoGithub/wiki/Introduction)
 * [Objective](https://github.com/UnbDroid/AprendendoGithub/wiki/Objective)
 * Installing and configuring the necessary
