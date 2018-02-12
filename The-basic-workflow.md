@@ -27,16 +27,16 @@ The image below shows how the 4 stages.
 
 ![](https://camo.githubusercontent.com/2f9bc8ae52acf8f5bcf4217f4184fdcb0213eef6/68747470733a2f2f7777772e6769742d746f7765722e636f6d2f6c6561726e2f636f6e74656e742f30312d6769742f30312d65626f6f6b2f656e2f30312d636f6d6d616e642d6c696e652f30342d72656d6f74652d7265706f7369746f726965732f30312d696e74726f64756374696f6e2f62617369632d72656d6f74652d776f726b666c6f772e706e67)
 
-Once you have the directory with the ```.git``` inside it, your repository is ```tracked``` by the git.
+Once you have the repository with the ```.git``` inside it, your repository is ```tracked``` by the git.
 
 
 That means there are the 3 stages inside the repository: Working Directory, Staging Area, Repository 
 
-To understand about these 3 stages, we have to know the basic commands. Let's suppose that we have 3 boxes:
+To understand about these 3 stages, we have an example. Let's suppose that we have 3 boxes:
 
 * Box A means Working Directory
 * Box B means Staging Area
-* Box C means the Last commit
+* Box C means the commits already done
 
 Imagine that you have the last version of ```myfile.txt``` in your last commit and you changed something inside it.
 
