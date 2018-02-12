@@ -65,5 +65,5 @@
 * Rebasing
 * Stashing
 * Tagging
-* Links úteis
-* Créditos
+* [Links úteis](https://github.com/UnbDroid/AprendendoGithub/wiki/Links-%C3%BAteis)
+* [Créditos](https://github.com/UnbDroid/AprendendoGithub/wiki/Cr%C3%A9ditos)
