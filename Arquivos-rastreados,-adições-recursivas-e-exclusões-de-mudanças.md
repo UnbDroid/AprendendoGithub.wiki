@@ -58,3 +58,5 @@ Para informar qual arquivo queremos desfazer a alteração, utilizamos os comand
 * ```git checkout -- meuarquivo.txt```
 
 Até o momento, não sei um comando para descartar todas as alterações feitas de uma vez. Assim, para restaurar a versão do ultimo commit, é necessário digitar os dois comandos.
+
+É importante dizer que, se não há o ```meuarquivo.txt``` no Espaço de trabalho e digitar o comando ```git reset```, então as alterações de ```meuarquivo.txt``` são movidos da Área de espera para o Espaço de trabalho.
