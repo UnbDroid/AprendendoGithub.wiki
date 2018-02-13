@@ -16,6 +16,8 @@ git commit -am "Minha mensagem"
 
 O comando ```-a``` indica que é para adicionar à Área de espera. Com esse comando, faz o commit diretamente.
 
+![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/GitTracked.png)
+
 # Editando arquivos
 
 # Adições recursivas
