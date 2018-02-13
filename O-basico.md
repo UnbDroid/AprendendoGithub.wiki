@@ -1,8 +1,8 @@
-* [Iniciando um novo repositório](https://github.com/UnbDroid/AprendendoGithub/wiki/Iniciando-com-um-novo-reposit%C3%B3rio)
-* [Fazendo parte de um repositório já existente](https://github.com/UnbDroid/AprendendoGithub/wiki/Fazendo-parte-de-um-reposit%C3%B3rio-j%C3%A1-existente)
-* [Fluxo basico de trabalho](https://github.com/UnbDroid/AprendendoGithub/wiki/Fluxo-basico-de-trabalho)
-* [Comandos status, add, commit, pull e push](https://github.com/UnbDroid/AprendendoGithub/wiki/Comandos-status,-add,-commit,-pull-e-push)
-* [Arquivos rastreados, adições recursivas e exclusões de mudanças](https://github.com/UnbDroid/AprendendoGithub/wiki/Arquivos-rastreados,-adi%C3%A7%C3%B5es-recursivas-e-exclus%C3%B5es-de-mudan%C3%A7as)
-* Renomeando, movendo e deletando
-* História e versões
-* Alias e Gitignore
+* [Iniciando um novo repositório](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Iniciando-com-um-novo-repositorio)
+* [Fazendo parte de um repositório já existente](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Fazendo-parte-de-um-repositorio-ja-existente)
+* [Fluxo basico de trabalho](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Fluxo-basico-de-trabalho)
+* [Comandos status, add, commit, pull e push](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Comandos-status,-add,-commit,-pull-e-push)
+* [Arquivos rastreados, adições recursivas e exclusões de mudanças](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Arquivos-rastreados,-adicoes-recursivas-e-exclusoes-de-mudancas)
+* [Renomeando, movendo e deletando](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Renomeando,-movendo-e-deletando)
+* [História e versões](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Historia-e-versoes)
+* [Alias e Gitignore](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico:Alias-e-Gitignore)

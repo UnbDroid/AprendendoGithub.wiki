@@ -1,0 +1,33 @@
+# Alias
+
+Às vezes é necessário que haja comandos mais simples para um mesmo comando. E isso que o alias faz.
+Para testar, vamos transformar o comando
+
+```
+git log --all --graph --decorate --oneline
+```
+
+em simplesmente
+
+```
+git hist
+```
+
+Para fazer isso, podemos utilizar o comando
+
+```
+git config --global alias.hist "log --all --graph --decorate --oneline"
+```
+
+ou também podemos abrir o ```.gitconfig``` através do comando
+
+```
+subl ~/.gitconfig
+```
+
+e então acrescentar as linhas ao arquivo:
+
+```
+[alias]
+	hist = log --all --graph --decorate --oneline
+```
