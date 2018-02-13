@@ -14,4 +14,35 @@ sudo ln -s /opt/p4merge/bin/p4merge /usr/local/bin/p4merge
 ```
 
 If you are using another operational system, google how to install P4merge on your operational system.
-To see if
+
+Now, open the ```.gitconfig``` using sublime typing the command on terminal:
+
+```
+subl ~/.gitconfig
+```
+
+and increase the following lines at the end of file:
+
+```
+[merge]
+    keepBackup = false;
+    tool = p4merge
+[mergetool]
+    prompt = false
+[mergetool "p4merge"]
+    cmd = p4merge "$BASE" "$LOCAL" "$REMOTE" "$MERGED"
+    keepTemporaries = false
+    trustExitCode = false
+    keepBackup = false
+[diff]
+    tool = p4merge
+[difftool]
+    prompt = false
+[difftool "p4merge"]
+    cmd = p4merge "$LOCAL" "$REMOTE"
+    keepTemporaries = false
+    trustExitCode = false
+    keepBackup = false
+```
+
+Save and close.
