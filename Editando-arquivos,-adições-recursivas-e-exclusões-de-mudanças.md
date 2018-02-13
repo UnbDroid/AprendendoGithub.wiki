@@ -1,3 +1,21 @@
+# Arquivos rastreados
+
+O git rastreia arquivos para manter seu controle.
+Arquivos modificados são rastreados enquanto novos arquivos não são rastreados.
+Para saber a lista de arquivos rastreados, digite dentro do repositório o comando:
+
+```
+git ls-files
+```
+
+É possivel fazer o commit de arquivos diretamente sem ter a necessidade de adicionalos à Área de espera. Contudo, o comando funciona somente com arquivos rastreados. Para fazer o commit:
+
+```
+git commit -am "Minha mensagem"
+```
+
+O comando ```-a``` indica que é para adicionar à Área de espera. Com esse comando, faz o commit diretamente.
+
 # Editando arquivos
 
 # Adições recursivas
