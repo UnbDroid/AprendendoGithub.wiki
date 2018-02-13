@@ -1,0 +1,5 @@
+* [Basico](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico)
+* [Merges rápidos](https://github.com/UnbDroid/AprendendoGithub/wiki/Merges-rapidos)
+* [Desabilitando Fast Forward](https://github.com/UnbDroid/AprendendoGithub/wiki/Desabilitando-Fast-Foward)
+* [Merges automáticos](https://github.com/UnbDroid/AprendendoGithub/wiki/Merges-automaticos)
+* [Merges conflitantes](https://github.com/UnbDroid/AprendendoGithub/wiki/Merges-conflitantes)
