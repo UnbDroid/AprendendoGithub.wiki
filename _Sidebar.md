@@ -13,20 +13,20 @@
     * [Comandos status, add, commit, pull e push](https://github.com/UnbDroid/AprendendoGithub/wiki/Comandos-status,-add,-commit,-pull-e-push)
     * [Arquivos rastreados, adições recursivas e exclusões de mudanças](https://github.com/UnbDroid/AprendendoGithub/wiki/Arquivos-rastreados,-adicoes-recursivas-e-exclusoes-de-mudancas)
     * [Renomeando, movendo e deletando](https://github.com/UnbDroid/AprendendoGithub/wiki/Renomeando,-movendo-e-deletando)
-    * História e versões
-    * Alias e Gitignore
-* Comparando
-    * Diretório de trabalho e Area de Espera
-    * Diretório de trabalho e Repositório Git
-    * Area de espera e Repositório Git
-    * Entre commits
-    * Branches principais local e remoto.
-* Branching and Merging
-    * Basico
-    * Merges rápidos
-    * Disabilitando Fast Forward
-    * Merges automáticos
-    * Merges conflitantes
+    * [História e versões](https://github.com/UnbDroid/AprendendoGithub/wiki/Historia-e-versoes)
+    * [Alias e Gitignore](https://github.com/UnbDroid/AprendendoGithub/wiki/Alias-e-Gitignore)
+* [Comparando](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando)
+    * [Diretório de trabalho e Area de Espera](https://github.com/UnbDroid/AprendendoGithub/wiki/Diretorio-de-trabalho-e-Area-de-Espera)
+    * [Diretório de trabalho e Repositório Git](https://github.com/UnbDroid/AprendendoGithub/wiki/Diretorio-de-trabalho-e-Repositorio-Git)
+    * [Area de espera e Repositório Git](https://github.com/UnbDroid/AprendendoGithub/wiki/Area-de-espera-e-Repositorio-Git)
+    * [Entre commits](https://github.com/UnbDroid/AprendendoGithub/wiki/Entre-commits)
+    * [Branches principais local e remoto](https://github.com/UnbDroid/AprendendoGithub/wiki/Branches-principais-local-e-remoto)
+* [Branching e Merging](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging)
+    * [Basico](https://github.com/UnbDroid/AprendendoGithub/wiki/Basico)
+    * [Merges rápidos](https://github.com/UnbDroid/AprendendoGithub/wiki/Merges-rapidos)
+    * [Desabilitando Fast Forward](https://github.com/UnbDroid/AprendendoGithub/wiki/Desabilitando-Fast-Foward)
+    * [Merges automáticos](https://github.com/UnbDroid/AprendendoGithub/wiki/Merges-automaticos)
+    * [Merges conflitantes](https://github.com/UnbDroid/AprendendoGithub/wiki/Merges-conflitantes)
 * Rebasing
 * Stashing
 * Tagging
