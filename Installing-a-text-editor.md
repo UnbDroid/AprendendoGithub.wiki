@@ -15,3 +15,18 @@ sudo apt-get install sublime-text
 If you are using another Linux's distribution, see the link below.
 
 These commands were gotten through this [link](https://www.sublimetext.com/docs/3/linux_repositories.html) on 27th jan 2018. If it's not working, follow the website instructions
+
+After doing that, we have to change the ```.gitconfig``` file. Type on terminal the command:
+
+```
+subl ~/.gitconfig
+```
+
+Doing that, the sublime text will appear. Inside this file you have the git configurations. If you wrote your name or email wrong, you can change on it. Now, we have to configure to git accept the main text editor as sublime text. To do that, increase the lines in the end of file:
+
+```
+[core]
+	editor = subl -w
+```
+
+Save and close.
