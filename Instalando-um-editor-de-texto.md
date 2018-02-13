@@ -16,7 +16,7 @@ Se você está usando outra distribuição Linux, veja o link abaixo.
 
 Estes comandos foram pegos através deste [link](https://www.sublimetext.com/docs/3/linux_repositories.html) em 27 de janeiro de 2018. Se não estiver funcionando, siga as instruções do site.
 
-After doing that, we have to change the ```.gitconfig``` file. Type on terminal the command:
+Depois de fazer isso, temos que mudar o arquivo ```.gitconfig```. Digite no terminal o comando:
 
 ```
 subl ~/.gitconfig
