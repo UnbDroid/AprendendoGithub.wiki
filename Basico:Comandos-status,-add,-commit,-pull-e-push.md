@@ -6,7 +6,7 @@ Agora, os comandos básicos que iremos usar são
 * $ git pull
 * $ git push
 
-![Add e commit](https://i.stack.imgur.com/1wPcg.png)
+![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/git.png)
 
 Se você apenas criou um repositório ou clonou, seu espaço de trabalho está limpo. Para saber se seu espaço de trabalho está limpo, apenas digite ```git status``` e se há a mensagem ```working directory clean``` então seu espaço de trabalho está limpo.
 
