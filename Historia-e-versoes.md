@@ -10,3 +10,7 @@ Nosso primeiro comando que vamos utilizar é:
 git log
 ```
 
+Na sua tela mostrará algo como:
+
+![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/gitlog.png)
+
