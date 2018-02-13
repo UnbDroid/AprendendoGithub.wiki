@@ -7,6 +7,7 @@ Depois de fazer isso, você tem que colocar seu nome e email nas configurações
 ```
 git config --global user.name SeuNome
 git config --global user.email SeuEmail@OQue.com
+git config --global credential.helper cache
 ```
 
 Se você digitou errado, não se preocupe. Com o editor de texto nós consertaremos isso.
