@@ -12,7 +12,7 @@
     * [Fluxo basico de trabalho](https://github.com/UnbDroid/AprendendoGithub/wiki/Fluxo-basico-de-trabalho)
     * [Comandos status, add, commit, pull e push](https://github.com/UnbDroid/AprendendoGithub/wiki/Comandos-status,-add,-commit,-pull-e-push)
     * [Arquivos rastreados, adições recursivas e exclusões de mudanças](https://github.com/UnbDroid/AprendendoGithub/wiki/Arquivos-rastreados,-adi%C3%A7%C3%B5es-recursivas-e-exclus%C3%B5es-de-mudan%C3%A7as)
-    * Renomeando, movendo e deletando
+    * [Renomeando, movendo e deletando](https://github.com/UnbDroid/AprendendoGithub/wiki/Renomeando,-movendo-e-deletando)
     * História e versões
     * Alias e Gitignore
 * Comparando

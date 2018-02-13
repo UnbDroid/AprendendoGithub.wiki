@@ -47,10 +47,10 @@ git add minhapasta/
 
 Uma vez que foi feito o commit e o Espaço de trabalho está limpo, a única maneira de desfazer a alteração é restaurando a versão anterior, o que veremos posteriormente.
 
-Mas para os casos em que ainda não foi commit, ou seja, as alterações ainda estão no Espaço de trabalho ou na Área de espera, podemos desfazer as alterações. Vamos supor que o arquivo ```meuarquivo.txt``` esteja alterado na Área de espera e no Espaço de trabalho. Então existe a possibilidade de:
+Mas para os casos em que ainda não foi commit, ou seja, as alterações ainda estão no Diretório de trabalho ou na Área de espera, podemos desfazer as alterações. Vamos supor que o arquivo ```meuarquivo.txt``` esteja alterado na Área de espera e no Diretório de trabalho. Então existe a possibilidade de:
 
 * Deletar a alteração da Área de Espera
-* Deletar a alteração do Espaço de trabalho
+* Deletar a alteração do Diretório de trabalho
 
 Para informar qual arquivo queremos desfazer a alteração, utilizamos os comandos respectivamente:
 
@@ -59,4 +59,4 @@ Para informar qual arquivo queremos desfazer a alteração, utilizamos os comand
 
 Até o momento, não sei um comando para descartar todas as alterações feitas de uma vez. Assim, para restaurar a versão do ultimo commit, é necessário digitar os dois comandos.
 
-É importante dizer que, se não há o ```meuarquivo.txt``` no Espaço de trabalho e digitar o comando ```git reset```, então as alterações de ```meuarquivo.txt``` são movidos da Área de espera para o Espaço de trabalho.
+É importante dizer que, se não há o ```meuarquivo.txt``` no Diretório de trabalho e digitar o comando ```git reset```, então as alterações de ```meuarquivo.txt``` são movidos da Área de espera para o Diretório de trabalho.
