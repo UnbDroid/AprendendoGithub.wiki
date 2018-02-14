@@ -16,8 +16,8 @@ Commit 536ac7f - Primeiro nome
 
 # As comparações
 
-* [Diretório de trabalho e Area de Espera](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Area-de-Espera-e-Diretorio-de-trabalho)
-* [Diretório de trabalho e Repositório Git](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Repositorio-Git-e-Diretorio-de-trabalho)
-* [Area de espera e Repositório Git](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Repositorio-Git-e-Area-de-espera)
+* [Area de Espera e Diretório de trabalho](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Area-de-Espera-e-Diretorio-de-trabalho)
+* [Repositório Git e Diretório de trabalho](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Repositorio-Git-e-Diretorio-de-trabalho)
+* [Repositório Git e Area de espera](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Repositorio-Git-e-Area-de-espera)
 * [Entre commits](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Entre-commits)
 * [Branches principais local e remoto](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Branches-principais-local-e-remoto)
