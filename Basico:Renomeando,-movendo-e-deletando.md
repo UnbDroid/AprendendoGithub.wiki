@@ -58,3 +58,13 @@ renamed:    folder/file.txt -> file.txt
 ```
 
 # Deletando
+
+Para deletar um arquivo existe duas maneiras: Utilizando o git ou não, respectivamente:
+
+```
+git rm arquivo
+rm arquivo
+```
+
+Quando utilizamos o primeiro comando, a modificação vai diretamente Área de espera. Quando utilizamos o segundo, a modificação vai para o Diretório de trabalho.
+Vale ressaltar que o primeiro comando para remover do git só funciona para arquivos rastreados. Logo, se você tentar remover algum arquivo não rastreado usando ```git rm```, irá acusar erro. 

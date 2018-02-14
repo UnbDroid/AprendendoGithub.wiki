@@ -1,3 +1,5 @@
+Conforme vamos aprendendo mais sobre como utilizar o git, precisamos comparar algumas alterações entre arquivos. De nada adianta termos um bom sistema de controle de versões se é necessário abrir os dois arquivos e verificar linha por linha no olho para ver as diferenças. Podemos utilizar um software, e é isso que faremos. Para isso precisamos da Ferramenta de Diferenciação, em que você aprendeu a configurar anteriormente através do link: [Instalando:Visual Merge and Diff tool](https://github.com/UnbDroid/AprendendoGithub/wiki/Instalando:Visual-Merge-e-Diff-tool)
+
 * [Diretório de trabalho e Area de Espera](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Diretorio-de-trabalho-e-Area-de-Espera)
 * [Diretório de trabalho e Repositório Git](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Diretorio-de-trabalho-e-Repositorio-Git)
 * [Area de espera e Repositório Git](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Area-de-espera-e-Repositorio-Git)
