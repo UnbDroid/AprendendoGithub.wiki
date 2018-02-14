@@ -19,3 +19,4 @@ E vemos a imagem:
 
 ![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/diff4.png)
 
+Se quisermos uma visão mais ampla de todas as alterações feitas, basta retirar ```-- nomes.txt```, que o git entenderá que é para mostrar a diferença de todos os arquivos, não apenas de um.

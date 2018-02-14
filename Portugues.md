@@ -20,7 +20,7 @@
     * [Repositório Git e Diretório de trabalho](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Repositorio-Git-e-Diretorio-de-trabalho)
     * [Repositório Git e Area de espera](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Repositorio-Git-e-Area-de-espera)
     * [Entre commits](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Entre-commits)
-    * [Branches principais local e remoto](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Branches-principais-local-e-remoto)
+    * [Branches](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Branches)
 * [Branching e Merging](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging)
     * [Basico](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Basico)
     * [Merges rápidos](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Merges-rapidos)
