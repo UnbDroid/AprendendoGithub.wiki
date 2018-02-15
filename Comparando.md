@@ -13,6 +13,13 @@ Commit b2dc9f4 - Segundo nome
 Commit 536ac7f - Primeiro nome
 ```
 
+Você pode usar as ferramentas de diferenciação depois para verificarem cada arquivo caso queiram. Além dos nomes dos commits acima, tem os commits do quinto e sexto nome:
+
+```
+Commit bbae5b7 - Sexto nome
+Commit 2600a4d - Quinto nome
+```
+
 
 # As comparações
 
