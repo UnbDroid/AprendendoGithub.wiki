@@ -23,11 +23,11 @@
     * [Branches](https://github.com/UnbDroid/AprendendoGithub/wiki/Comparando:Branches)
 * [Branching e Merging](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging)
     * [Basico](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Basico)
-    * [Merges rápidos](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Merges-rapidos)
+    * [Fast Foward](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Fast-Foward)
     * [Desabilitando Fast Forward](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Desabilitando-Fast-Foward)
     * [Merges automáticos](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Merges-automaticos)
     * [Merges conflitantes](https://github.com/UnbDroid/AprendendoGithub/wiki/Branching-e-Merging:Merges-conflitantes)
-* Rebasing
+* [Rebase](https://github.com/UnbDroid/AprendendoGithub/wiki/Rebase)
 * Stashing
 * Tagging
 * [Links úteis](https://github.com/UnbDroid/AprendendoGithub/wiki/Links-Uteis)

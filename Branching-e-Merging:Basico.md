@@ -4,9 +4,9 @@ Ou melhor, um branch é como um Clone das Sombras do Naruto:
 * Cada Naruto é um branch
 * Cada modificação nas informações significa um commit
 
-Quando o Naruto faz um Clone das sombras, o verdadeiro e o clone das sombras possuem as mesmas informações: Ocorre uma ramificação de um ```branch```.
+Quando o Naruto faz um Clone das sombras, o verdadeiro e o clone das sombras possuem as mesmas informações: Ocorre uma ramificação e um novo ```branch``` é criado.
 
-Vamos chamar esse clone das sombras de Sasuke, apenas o nome, porque ainda é um clone do naruto.
+Vamos chamar esse clone das sombras de ```sasuke```, apenas o nome, porque ainda é um clone do naruto.
 Então temos o branch ```master``` que é o Naruto original. E temos o branch ```sasuke```.
 
 Então suponha que ```sasuke``` vá para longe do ```master```(lembra do treinamento do Rasen-shuriken?).
@@ -66,5 +66,11 @@ Para deletar um ```branch```
 
 ```
 git branch -d sakura
+```
+
+Um comando para fazer a criação e mudança para o novo branch é:
+
+```
+git checkout -b sasuke
 ```
 
