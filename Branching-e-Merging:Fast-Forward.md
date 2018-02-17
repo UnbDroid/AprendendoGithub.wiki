@@ -15,7 +15,7 @@ Depois disso, utilizaremos os comandos para saber a situação atual:
 ```
 git status
 git branch
-git hist -10
+git hist
 ```
 
 Depois destes comandos, faça algumas modificações em alguns arquivos e faça pelo menos um commit e limpe seu Espaço de Trabalho(workspace). Agora digite os comandos para saber a situação atual.
@@ -37,3 +37,21 @@ Agora, o que realmente aconteceu? Por que ao saber a situação atual, parece qu
 ![Somente para ver se um gif funciona](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/gato.gif)
 
 # Desabilitando o Fast Forward
+
+Agora que aprendemos o básico de como fazer um merge, vamos observar o histório da commits:
+
+```
+git hist
+```
+
+```
+Merge branch 'master' into sasuke
+```
+
+Para desabilitar o Fast Foward, é simples: acrescentamos ```--no-ff```:
+
+```
+git merge sasuke --no-ff
+```
+
+Desabilitando o Fast Foward, é possivel 
