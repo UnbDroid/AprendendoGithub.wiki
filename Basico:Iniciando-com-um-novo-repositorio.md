@@ -11,22 +11,22 @@ O que fazemos para dizer ao git? Temos um único comando:
 
 ```git init```
 
-Primeiro, va para a pasta de trabalho, onde seus arquivos e repositórios git ficarão. No nosso caso, criaremos uma pasta chamada ```GitHub``` na nossa ```home```. Para fazer isso, digite os comandos:
+Primeiro, va para a pasta de trabalho, onde seus arquivos e repositórios git ficarão. No nosso caso, criaremos uma pasta chamada ```Git``` na nossa ```home```. Para fazer isso, digite os comandos:
 
 ```
-mkdir ~/GitHub
-cd ~/GitHub/
+mkdir ~/Git
+cd ~/Git/
 ```
 
-Agora, o nome do nosso projeto(ou nome do repositório se preferir) é ```PrimeiroRepositorio```. Para fazer isso, digite os comandos:
+Agora, o nome do nosso projeto(ou nome do repositório se preferir) é ```AprenderGit```. Para fazer isso, digite os comandos:
 
 ```
-mkdir PrimeiroRepositorio
-cd PrimeiroRepositorio
+mkdir AprenderGit
+cd AprenderGit
 git init
 ```
 
-Então, nosso primeiro repositório está criado. Todos os arquivos(até este momento não há arquivos dentro) dentro da pasta ```~/GitHub/PrimeiroRepositorio/``` são rastreados pelo git. Para ver se o git está realmente funcionando, digite ```git status```, se tudo está funcionando bem, você receberá a mensagem:
+Então, nosso primeiro repositório está criado. Todos os arquivos(até este momento não há arquivos dentro) dentro da pasta ```~/Git/AprenderGit/``` são rastreados pelo git. Para ver se o git está realmente funcionando, digite ```git status```, se tudo está funcionando bem, você receberá a mensagem:
 
 ```
 On branch master
@@ -35,3 +35,5 @@ Initial commit
 
 nothing to commit (create/copy files and use "git add" to track)
 ```
+
+![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/gitinit.png)
