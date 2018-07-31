@@ -36,4 +36,4 @@ Initial commit
 nothing to commit (create/copy files and use "git add" to track)
 ```
 
-![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/gitinit.png)
+![](https://raw.githubusercontent.com/UnbDroid/AprendendoGithub/master/images/gitinit.gif)
