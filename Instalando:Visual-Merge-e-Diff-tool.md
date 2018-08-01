@@ -9,7 +9,8 @@ No terminal, digite os seguintes comandos:
 
 ```
 sudo mkdir /opt/p4merge
-sudo mv * /opt/p4merge
+sudo mv bin/ /opt/p4merge
+sudo mv lib/ /opt/p4merge
 sudo ln -s /opt/p4merge/bin/p4merge /usr/local/bin/p4merge
 ```
 
