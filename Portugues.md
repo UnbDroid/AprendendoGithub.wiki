@@ -1,4 +1,4 @@
-r## Curso Git
+## Curso Git
 
 * [Introdução](https://github.com/UnbDroid/AprendendoGithub/wiki/Introducao)
 * [Objetivo](https://github.com/UnbDroid/AprendendoGithub/wiki/Objetivo)
