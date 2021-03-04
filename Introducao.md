@@ -4,6 +4,6 @@ A primeira coisa que devemos saber é alguns conceitos basicos sobre git. Tudo q
 
 Nós usaremos a plaforma GitHub. Onde você pode acessar através do link ```https://github.com/``` e não precisa pagar para usar. Você pode pagar por algumas vantagens, mas não é util para nosso objetivo.
 
-Por que usaremos o Git? Porque é gratuito, muito útil para compartilhar códigos, cimples e tem um poderoso sistema de controle de versões que veremos mais adiante.
+Por que usaremos o Git? Porque é gratuito, muito útil para compartilhar códigos, simples e tem um poderoso sistema de controle de versões que veremos mais adiante.
 
 O repositório é apenas para aprender git. Desta maneira, todos os arquivos neste repositório são exemplos.
